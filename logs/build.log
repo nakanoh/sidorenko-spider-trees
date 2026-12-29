@@ -1,0 +1,35 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+$ git -C .lake/packages/mathlib rev-parse HEAD
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+$ cat .lake/packages/mathlib/lean-toolchain
+leanprover/lean4:v4.36.0
+$ lake --wfail build
+✔ [4233/4543] Built Spider.Patterns (1.3s)
+✔ [4564/4631] Built Spider.Base (1.9s)
+✔ [4578/4634] Built Spider.Arithmetic (1.8s)
+✔ [4580/4634] Built Spider.Tournament (1.3s)
+✔ [4581/4634] Built Spider.Alt (1.6s)
+✔ [4594/4634] Built Challenge (1.9s)
+✔ [4595/4634] Built Spider.Kernel (2.7s)
+✔ [4599/4634] Built Spider.Model (1.2s)
+✔ [4600/4634] Built Spider.Exponential (1.9s)
+✔ [4603/4634] Built Spider.Potential (1.9s)
+✔ [4605/4634] Built Spider.Conclusion (1.2s)
+✔ [4607/4634] Built Spider.VarMean (2.0s)
+✔ [4609/4634] Built Spider.Graph (2.5s)
+✔ [4611/4634] Built Spider.Variance (2.2s)
+✔ [4613/4634] Built Spider.VarMass (2.6s)
+✔ [4615/4634] Built Spider.Counting (2.2s)
+✔ [4616/4634] Built Spider.Normalize (2.6s)
+✔ [4619/4634] Built Spider.Drop (2.0s)
+✔ [4621/4634] Built Spider.Outward (2.2s)
+✔ [4623/4634] Built Spider.Pairing (2.4s)
+✔ [4625/4634] Built Spider.VarCoeff (2.3s)
+✔ [4627/4634] Built Spider.Variation (1.9s)
+✔ [4629/4634] Built Spider.Balanced (1.7s)
+✔ [4632/4634] Built Solution (2.2s)
+Build completed successfully (4634 jobs).
+exit = 0

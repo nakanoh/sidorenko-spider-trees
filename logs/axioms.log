@@ -1,0 +1,23 @@
+$ lake env lean --stdin
+module
+import Solution
+#print axioms SidorenkoConjecture.spider_outward
+#print axioms SidorenkoConjecture.spider_four
+#print axioms SidorenkoConjecture.spider_five
+#print axioms SidorenkoConjecture.spider_six
+#print axioms SidorenkoConjecture.spider_234m
+#print axioms SidorenkoConjecture.spider_alternating
+#print axioms SidorenkoConjecture.spider_distinct
+#print axioms SidorenkoConjecture.tournament_anti_sidorenko_trees_of_spider
+
+'SidorenkoConjecture.spider_outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidorenkoConjecture.spider_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidorenkoConjecture.spider_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidorenkoConjecture.spider_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidorenkoConjecture.spider_234m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidorenkoConjecture.spider_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidorenkoConjecture.spider_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidorenkoConjecture.tournament_anti_sidorenko_trees_of_spider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 8/8 exact three-element dependency sets

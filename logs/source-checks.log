@@ -1,0 +1,13 @@
+python3 -B audit/spider/verify.py
+PASS spider symbolic identities, exact thresholds, structural witness [[4, 67], [5, 149], [6, 316]]
+python3 -B audit/spider/crosscheck.py
+PASS spider exhaustive small tournaments 1099 host-pattern pairs 3297
+PASS spider weighted tests 200
+python3 -B audit/spider/tamper.py
+PASS spider negative tests 14
+python3 -B audit/spider/balanced/verify.py
+PASS balanced rational reductions, offsets and distinct-leg starts (160, 216, 20, 23)
+python3 -B audit/spider/balanced/crosscheck.py
+PASS balanced exhaustive integer counts 1099 hosts 3297 pairs; positive counts by pattern [946, 946, 946]
+python3 -B audit/spider/balanced/tamper.py
+PASS balanced negative tests 16

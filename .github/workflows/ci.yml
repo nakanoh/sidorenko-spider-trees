@@ -1,0 +1,50 @@
+name: Verify spider trees
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify files and source pins
+        run: |
+          sha256sum --check SHA256SUMS
+          sha256sum --check audit/input.sha256
+          python3 scripts/layout.py
+          python3 scripts/upstream.py
+          bash scripts/source_checks.sh
+      - name: Check v0.4 metadata
+        run: |
+          python3 -m venv "$RUNNER_TEMP/schema"
+          "$RUNNER_TEMP/schema/bin/pip" install PyYAML jsonschema
+          "$RUNNER_TEMP/schema/bin/python" scripts/metadata.py
+      - uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          build: true
+      - name: Rebuild, replay and test the statements
+        run: |
+          lake --wfail build
+          lake env python3 scripts/replay.py
+          python3 scripts/axioms.py
+          lake env python3 scripts/mutations.py
+      - name: Run Comparator in Bubblewrap
+        # Ubuntu hosted runner only. Restore the user-namespace setting on exit.
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y bubblewrap
+          key=kernel.apparmor_restrict_unprivileged_userns
+          if [ "$(sysctl -n "$key" 2>/dev/null || echo 0)" = 1 ]; then
+            sudo sysctl -w "$key=0"
+            trap 'sudo sysctl -w "$key=1"' EXIT
+          fi
+          lake comparator

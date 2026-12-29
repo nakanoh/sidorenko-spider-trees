@@ -1,0 +1,14 @@
+Input: FC-scout-batch15b-wiki-20261228.zip
+PASS size 196915 bytes
+PASS SHA256 db98a19e0f47f3e6f9009d941c6f363e7ec5d00f2397080a840e46cfa78b3c75
+PASS scope and ten selected source hashes
+audit/spider/balanced/certificate.json: OK
+audit/spider/balanced/crosscheck.py: OK
+audit/spider/balanced/proof.md: OK
+audit/spider/balanced/tamper.py: OK
+audit/spider/balanced/verify.py: OK
+audit/spider/certificate.json: OK
+audit/spider/crosscheck.py: OK
+audit/spider/proof.md: OK
+audit/spider/tamper.py: OK
+audit/spider/verify.py: OK

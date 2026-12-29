@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SidorenkoConjecture.spider_outward",
+    "SidorenkoConjecture.spider_four",
+    "SidorenkoConjecture.spider_five",
+    "SidorenkoConjecture.spider_six",
+    "SidorenkoConjecture.spider_234m",
+    "SidorenkoConjecture.spider_alternating",
+    "SidorenkoConjecture.spider_distinct",
+    "SidorenkoConjecture.tournament_anti_sidorenko_trees_of_spider"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

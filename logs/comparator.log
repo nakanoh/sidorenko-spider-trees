@@ -1,0 +1,13 @@
+$ lake comparator --inadvisably-no-sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+Build completed successfully (2566 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, SidorenkoConjecture.spider_outward, SidorenkoConjecture.spider_four, SidorenkoConjecture.spider_five, SidorenkoConjecture.spider_six, SidorenkoConjecture.spider_234m, SidorenkoConjecture.spider_alternating, SidorenkoConjecture.spider_distinct, SidorenkoConjecture.tournament_anti_sidorenko_trees_of_spider, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (4630 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, SidorenkoConjecture.spider_outward, SidorenkoConjecture.spider_four, SidorenkoConjecture.spider_five, SidorenkoConjecture.spider_six, SidorenkoConjecture.spider_234m, SidorenkoConjecture.spider_alternating, SidorenkoConjecture.spider_distinct, SidorenkoConjecture.tournament_anti_sidorenko_trees_of_spider, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+exit = 0

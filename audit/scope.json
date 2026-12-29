@@ -1,0 +1,17 @@
+{
+  "file": "SidorenkoConjecture.lean",
+  "path": "FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/SidorenkoConjecture.lean",
+  "blob_sha1": "88c4f17a2e4d56c9cd6684613d010089bae31e88",
+  "sha256": "8ceba3c6f03557dec32fc0af947abaefa1fd2af6129d0a51d9d55efa4fd9c1e4",
+  "bytes": 46858,
+  "research_open_tags": [
+    153,
+    174
+  ],
+  "open_names": [
+    "tournament_anti_sidorenko_trees_conjecture",
+    "tournament_anti_sidorenko_trees_conjecture_tournamenton"
+  ],
+  "batch14": "not_reviewed"
+}

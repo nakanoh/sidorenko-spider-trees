@@ -1,0 +1,12 @@
+google-deepmind/formal-conjectures d3dbc6f0a6e87ee69238d653b045db30ca5a6c63
+FormalConjectures/Wikipedia/SidorenkoConjecture.lean 46858 B
+Git blob 88c4f17a2e4d56c9cd6684613d010089bae31e88 
+SHA256 8ceba3c6f03557dec32fc0af947abaefa1fd2af6129d0a51d9d55efa4fd9c1e4
+FormalConjecturesForMathlib/Combinatorics/Digraph/Tournament.lean 2841 B
+Git blob b092b9348375ba18f40a0f0fa5c600e965deb69e 
+SHA256 48c6894512423a2b58125a5ec304ad3abe045d15ed8acee5af4374723f50a2a7
+PASS Tournament.lean is byte-identical after moving module to the first line
+PASS Challenge matches lines 154–162 with only the added Covered T premise
+PASS Challenge contains all four definition blocks verbatim
+PASS Solution matches lines 154–162 with only the added Covered T premise
+PASS SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture

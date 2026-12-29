@@ -1,0 +1,27 @@
+Challenge.lean                  264 lines   9647 bytes
+Solution.lean                    97 lines   4002 bytes
+Spider/Alt.lean                  23 lines    470 bytes
+Spider/Arithmetic.lean           36 lines   1358 bytes
+Spider/Balanced.lean             64 lines   3166 bytes
+Spider/Base.lean                 53 lines   1610 bytes
+Spider/Conclusion.lean           31 lines   1314 bytes
+Spider/Counting.lean            275 lines  10383 bytes
+Spider/Drop.lean                164 lines   6159 bytes
+Spider/Exponential.lean          93 lines   3465 bytes
+Spider/Graph.lean               157 lines   5278 bytes
+Spider/Kernel.lean              217 lines   9536 bytes
+Spider/Model.lean                79 lines   2169 bytes
+Spider/Normalize.lean           137 lines   5178 bytes
+Spider/Outward.lean             128 lines   5512 bytes
+Spider/Pairing.lean             137 lines   5675 bytes
+Spider/Patterns.lean             19 lines    592 bytes
+Spider/Potential.lean           129 lines   4567 bytes
+Spider/Tournament.lean           79 lines   2841 bytes
+Spider/VarCoeff.lean            129 lines   4478 bytes
+Spider/VarMass.lean             122 lines   4837 bytes
+Spider/VarMean.lean              98 lines   3258 bytes
+Spider/Variance.lean            150 lines   6289 bytes
+Spider/Variation.lean           101 lines   3783 bytes
+PASS 24 module headers, 23 proof-side sources free of banned tokens
+PASS 8 Challenge holes and only Mathlib imports
+PASS regular files, no symlinks, permitted sizes and exact four-key comparison config

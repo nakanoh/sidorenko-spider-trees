@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Tournament anti-Sidorenko orientations of spider trees"
+  description: >-
+    For spiders with k at least four positive-length legs and L total edges,
+    orient all arcs outward when 3(L - 2k) is at least 16(2^k - k - 1).
+    This covers every four-leg spider with at least 67 edges. A second orientation
+    reverses only the first edge on even-numbered legs in nondecreasing order
+    of length. It suffices that L is at least 2k + 160 for even k or 2k + 216
+    for odd k. Each orientation works simultaneously for all nonempty finite
+    tournaments, with homomorphism density at most (1/2)^L.
+  authors: ["Hirofumi Nakano"]
+  responsible_maintainers: ["Hirofumi Nakano"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05C20", "05C05", "05C60"]
+sources:
+  - title: "Outward spider trees in finite tournaments"
+    type: other
+    id: "sha256:94b3d7a498f97b288a48ce7015f9fb999ad6378ded384ce112b3d3da4270a6f5"
+    location: "audit/spider/proof.md"
+    relationship: formalizes
+    note: "Supplied Japanese proof, first family and numerical consequences."
+  - title: "A linear total-length bound by alternating the first edges"
+    type: other
+    id: "sha256:8eeb52b62cd2ecb760ad1fee011a7daa7b352f02a295a894b1777630c585036b"
+    location: "audit/spider/balanced/proof.md"
+    relationship: formalizes
+    note: "Supplied Japanese proof, second family and distinct-length corollary."
+  - title: "Tournament Anti-Sidorenko Trees Conjecture"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L154-L163"
+    location: "SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture"
+    relationship: background
+    note: "Only the restriction to the union of the two spider families is proved."
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Combinatorics/Digraph/Tournament.lean"
+    relationship: builds-on
+    note: "Reuses the directed graph definitions. The module header was moved to line one."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L154-L163"
+    relationship: adapts
+    note: "Retains both vertex universes and inserts Covered T before the tree hypothesis."
+status:
+  scope: >-
+    Positive lengths and k >= 4 are required in the submitted families.
+    The outward condition gives thresholds 67, 149 and 316 at k = 4, 5 and 6,
+    including (2,3,4,m) for m >= 58. The alternating condition implies coverage
+    for distinct lengths with even k >= 20 or odd k >= 23. All bounds concern
+    nonempty finite tournament hosts and arbitrary relabelings. There is no claim
+    of optimality, of covering every spider, of a proof for all trees, of a
+    tournamenton result, or of a result on the separate undirected conjecture.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: SidorenkoConjecture.spider_outward
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: SidorenkoConjecture.spider_four
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: SidorenkoConjecture.spider_five
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: SidorenkoConjecture.spider_six
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: SidorenkoConjecture.spider_234m
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: SidorenkoConjecture.spider_alternating
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: SidorenkoConjecture.spider_distinct
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: SidorenkoConjecture.tournament_anti_sidorenko_trees_of_spider
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+      comparator_config: comparator.json
+      literature_dependencies: []
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Parallel development of graph, analytic and integration proofs with Lean 4.36.0 and Mathlib. Kernel replay, statement comparison and negative tests."
+      prompting_notes: "Formalize both constructions from the supplied proofs at the fixed upstream revision. No publication was requested."
+  spend_usd: "not tracked"
+  notes: >-
+    The project owner provided the problem selection, source material and
+    verification criteria. Codex agents wrote and checked the Lean development,
+    scripts and documentation. The human attribution uses the owner's supplied
+    display name. No independent human review or third-party endorsement is claimed.
+fidelity:
+  divergences: >-
+    The two numerical regimes and orientation conventions are preserved.
+    Positive lengths are encoded internally by their predecessors. The proof
+    uses finite recurrences for block bounds, exponential decay for the final
+    outward estimate and a squared secant-slope estimate in the second case.
+    The full finite conjecture has an additional Covered T premise here.
+    Exploratory priority comparisons and threshold optimality are outside the claims.
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex"]
+  notes: >-
+    The definitions and quantifier order were checked against the pinned sources.
+    Local mechanical evidence is under logs. Bubblewrap could not mount the
+    sandbox here. The local comparison ran without sandbox isolation.
+alignment:
+  namespace: SidorenkoConjecture
+  statements:
+    - source: "Outward proof and positive length specializations"
+      lean: SidorenkoConjecture.spider_outward
+      module: Solution
+      status: proved
+    - source: "Alternating first edges, including repeated lengths"
+      lean: SidorenkoConjecture.spider_alternating
+      module: Solution
+      status: proved
+    - source: "Finite question at line 154"
+      lean: SidorenkoConjecture.tournament_anti_sidorenko_trees_of_spider
+      module: Solution
+      status: adapted
+      note: "Proved under the explicit family restriction Covered T."
+acknowledgements: "The supplied mathematical notes, the Formal Conjectures authors, Lean and Mathlib contributors."

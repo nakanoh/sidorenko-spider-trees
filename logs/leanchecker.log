@@ -1,0 +1,73 @@
+$ leanchecker --verbose Challenge
+replaying Challenge
+exit = 0
+$ leanchecker --verbose Solution
+replaying Solution
+exit = 0
+$ leanchecker --verbose Spider.Alt
+replaying Spider.Alt
+exit = 0
+$ leanchecker --verbose Spider.Arithmetic
+replaying Spider.Arithmetic
+exit = 0
+$ leanchecker --verbose Spider.Balanced
+replaying Spider.Balanced
+exit = 0
+$ leanchecker --verbose Spider.Base
+replaying Spider.Base
+exit = 0
+$ leanchecker --verbose Spider.Conclusion
+replaying Spider.Conclusion
+exit = 0
+$ leanchecker --verbose Spider.Counting
+replaying Spider.Counting
+exit = 0
+$ leanchecker --verbose Spider.Drop
+replaying Spider.Drop
+exit = 0
+$ leanchecker --verbose Spider.Exponential
+replaying Spider.Exponential
+exit = 0
+$ leanchecker --verbose Spider.Graph
+replaying Spider.Graph
+exit = 0
+$ leanchecker --verbose Spider.Kernel
+replaying Spider.Kernel
+exit = 0
+$ leanchecker --verbose Spider.Model
+replaying Spider.Model
+exit = 0
+$ leanchecker --verbose Spider.Normalize
+replaying Spider.Normalize
+exit = 0
+$ leanchecker --verbose Spider.Outward
+replaying Spider.Outward
+exit = 0
+$ leanchecker --verbose Spider.Pairing
+replaying Spider.Pairing
+exit = 0
+$ leanchecker --verbose Spider.Patterns
+replaying Spider.Patterns
+exit = 0
+$ leanchecker --verbose Spider.Potential
+replaying Spider.Potential
+exit = 0
+$ leanchecker --verbose Spider.Tournament
+replaying Spider.Tournament
+exit = 0
+$ leanchecker --verbose Spider.VarCoeff
+replaying Spider.VarCoeff
+exit = 0
+$ leanchecker --verbose Spider.VarMass
+replaying Spider.VarMass
+exit = 0
+$ leanchecker --verbose Spider.VarMean
+replaying Spider.VarMean
+exit = 0
+$ leanchecker --verbose Spider.Variance
+replaying Spider.Variance
+exit = 0
+$ leanchecker --verbose Spider.Variation
+replaying Spider.Variation
+exit = 0
+PASS 24/24 modules in separate processes

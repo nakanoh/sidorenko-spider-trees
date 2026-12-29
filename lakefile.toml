@@ -1,0 +1,16 @@
+name = "sidorenko-spider-trees"
+version = "1.0.0"
+defaultTargets = ["Spider", "Solution", "Challenge"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+[[lean_lib]]
+name = "Spider"
+globs = ["Spider.+"]
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "Challenge"
+# Only the eight intentional statement holes in this declaration-only library.
+moreLeanArgs = ["-Dwarn.sorry=false"]
